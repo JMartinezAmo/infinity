@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity — Futbolines Val</title>
+  <meta name="description" content="Futbolín Infinity by Futbolines Val. ITSF Certified. Official table of the 2025 World Championship. Since 1947.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-text">VAL</span>
+        <span class="nav__logo-divider"></span>
+        <span class="nav__logo-sub">INFINITY</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#heritage" data-i18n="nav.heritage">Legado</a></li>
+        <li><a href="#features" data-i18n="nav.features">Características</a></li>
+        <li><a href="#design" data-i18n="nav.design">Diseño</a></li>
+        <li><a href="#worldcup" data-i18n="nav.worldcup">Mundial</a></li>
+        <li><a href="#specs" data-i18n="nav.specs">Especificaciones</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+      <div class="nav__right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-switcher__current" id="langBtn" aria-label="Change language">
+            <span id="currentLang">ES</span>
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-switcher__dropdown" id="langDropdown">
+            <button data-lang="es" class="lang-switcher__option active">Español</button>
+            <button data-lang="en" class="lang-switcher__option">English</button>
+            <button data-lang="fr" class="lang-switcher__option">Français</button>
+          </div>
+        </div>
+        <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__particles" id="particles"></div>
+      <div class="hero__lines">
+        <div class="hero__line"></div>
+        <div class="hero__line"></div>
+        <div class="hero__line"></div>
+        <div class="hero__line"></div>
+        <div class="hero__line"></div>
+      </div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge reveal" data-delay="0">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1L10.2 5.5L15 6.2L11.5 9.6L12.4 14.4L8 12.1L3.6 14.4L4.5 9.6L1 6.2L5.8 5.5L8 1Z" fill="currentColor"/></svg>
+        <span data-i18n="hero.badge">Certificado ITSF · Mesa Oficial del Mundial 2025</span>
+      </div>
+      <h1 class="hero__title reveal" data-delay="200">
+        <span class="hero__title-line hero__title-line--gold">INFINITY</span>
+      </h1>
+      <p class="hero__subtitle reveal" data-delay="400" data-i18n="hero.subtitle">La experiencia definitiva del futbolín. Creado por profesionales, para profesionales.</p>
+      <div class="hero__cta reveal" data-delay="600">
+        <a href="#contact" class="btn btn--primary" data-i18n="hero.cta">Solicitar información</a>
+        <a href="#features" class="btn btn--ghost" data-i18n="hero.cta2">Descubrir más</a>
+      </div>
+      <div class="hero__stats reveal" data-delay="800">
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="1947">1947</span>
+          <span class="hero__stat-label" data-i18n="hero.stat1">Año de fundación</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="130">130</span>
+          <span class="hero__stat-unit">kg</span>
+          <span class="hero__stat-label" data-i18n="hero.stat2">Robustez profesional</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number">#1</span>
+          <span class="hero__stat-label" data-i18n="hero.stat3">En velocidad de rebote</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Heritage -->
+  <section class="heritage section" id="heritage">
+    <div class="container">
+      <div class="heritage__grid">
+        <div class="heritage__content">
+          <span class="section__label reveal" data-i18n="heritage.label">Nuestro legado</span>
+          <h2 class="section__title reveal" data-i18n="heritage.title">Desde 1947, forjando la tradición del futbolín español</h2>
+          <p class="section__text reveal" data-i18n="heritage.text1">Futbolines Val es la empresa de referencia en España para jugadores y profesionales del mundo del futbolín. Una pasión que se ha transmitido de generación en generación durante más de 75 años.</p>
+          <p class="section__text reveal" data-i18n="heritage.text2">Desde nuestra fábrica en María de Huerva, Zaragoza, cada futbolín es fabricado 100% artesanalmente, combinando la sabiduría heredada con la innovación más avanzada.</p>
+          <div class="heritage__highlights reveal">
+            <div class="heritage__highlight">
+              <span class="heritage__highlight-number" data-count="75">75+</span>
+              <span class="heritage__highlight-text" data-i18n="heritage.years">Años de historia</span>
+            </div>
+            <div class="heritage__highlight">
+              <span class="heritage__highlight-number">100%</span>
+              <span class="heritage__highlight-text" data-i18n="heritage.handmade">Artesanal</span>
+            </div>
+            <div class="heritage__highlight">
+              <span class="heritage__highlight-number" data-i18n="heritage.warranty">10 años</span>
+              <span class="heritage__highlight-text" data-i18n="heritage.warrantyLabel">Garantía</span>
+            </div>
+          </div>
+        </div>
+        <div class="heritage__visual reveal">
+          <div class="heritage__image-frame">
+            <div class="heritage__image-placeholder">
+              <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="500" rx="8" fill="#1a1a1a"/>
+                <rect x="60" y="120" width="280" height="180" rx="4" fill="#252525" stroke="#c9a84c" stroke-width="1"/>
+                <line x1="200" y1="120" x2="200" y2="300" stroke="#333" stroke-width="1"/>
+                <circle cx="200" cy="210" r="20" stroke="#c9a84c" stroke-width="1" fill="none"/>
+                <rect x="80" y="180" width="8" height="60" rx="2" fill="#c9a84c" opacity="0.6"/>
+                <rect x="120" y="180" width="8" height="60" rx="2" fill="#c9a84c" opacity="0.6"/>
+                <rect x="272" y="180" width="8" height="60" rx="2" fill="#c9a84c" opacity="0.6"/>
+                <rect x="312" y="180" width="8" height="60" rx="2" fill="#c9a84c" opacity="0.6"/>
+                <text x="200" y="400" text-anchor="middle" fill="#555" font-family="Inter" font-size="14">Futbolín Val Infinity</text>
+                <text x="200" y="425" text-anchor="middle" fill="#444" font-family="Inter" font-size="11">Reemplazar con foto del producto</text>
+              </svg>
+            </div>
+            <div class="heritage__image-accent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="features__header">
+        <span class="section__label reveal" data-i18n="features.label">Características</span>
+        <h2 class="section__title reveal" data-i18n="features.title">Diseñado sin compromiso</h2>
+        <p class="section__subtitle reveal" data-i18n="features.subtitle">Cada detalle del Infinity ha sido meticulosamente pensado para ofrecer una competición inigualable.</p>
+      </div>
+      <div class="features__grid">
+
+        <!-- ITSF -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/><path d="M24 12L27.5 19.2L35.4 20.3L29.7 25.8L31.1 33.7L24 29.9L16.9 33.7L18.3 25.8L12.6 20.3L20.5 19.2L24 12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.itsf.title">Certificado ITSF</h3>
+          <p class="feature-card__text" data-i18n="features.itsf.text">Homologado por la Federación Internacional de Futbolín de Mesa. Apto para International Series, Master Series y Pro Tour.</p>
+        </div>
+
+        <!-- Speed -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M6 36C6 36 12 12 24 12C36 12 42 36 42 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M24 12V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M24 28L32 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="28" r="3" fill="currentColor"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.speed.title">Velocidad extrema</h3>
+          <p class="feature-card__text" data-i18n="features.speed.text">Los rebotes más rápidos y la velocidad más emocionante del mercado. Diseñado para los amantes de la adrenalina en la competición más enérgica.</p>
+        </div>
+
+        <!-- LED -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="20" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M20 32H28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M21 36H27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M22 40H26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M24 8V4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M35 11L38 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M13 11L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.led.title">Campo iluminado</h3>
+          <p class="feature-card__text" data-i18n="features.led.text">Iluminación LED integrada que garantiza la mejor visibilidad posible para decisiones precisas y tiros estratégicos en cada momento.</p>
+        </div>
+
+        <!-- Counter -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="12" width="32" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M18 20V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 22V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M30 18V28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="14" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="34" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.counter.title">Marcador electrónico</h3>
+          <p class="feature-card__text" data-i18n="features.counter.text">Marcador electrónico programable y sistema de bolas para un seguimiento preciso de victorias y desafíos. Experiencia personalizable.</p>
+        </div>
+
+        <!-- Durability -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L40 12V24C40 34 32 42 24 44C16 42 8 34 8 24V12L24 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 24L22 28L30 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.durability.title">Durabilidad extrema</h3>
+          <p class="feature-card__text" data-i18n="features.durability.text">130 kg de robustez y resistencia. Construido para soportar la competición más intensa sin preocuparte por daños o roturas.</p>
+        </div>
+
+        <!-- 2-Leg Players -->
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="10" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M18 20H30V30H18V20Z" stroke="currentColor" stroke-width="1.5"/><path d="M20 30V42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M28 30V42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-card__title" data-i18n="features.players.title">Jugadores únicos</h3>
+          <p class="feature-card__text" data-i18n="features.players.text">El único futbolín de competición con muñecos de piernas separadas. Diseñados según medidas reglamentarias para un juego auténtico.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Design -->
+  <section class="design section" id="design">
+    <div class="design__bg"></div>
+    <div class="container">
+      <div class="design__grid">
+        <div class="design__visual reveal">
+          <div class="design__image-frame">
+            <div class="design__image-placeholder">
+              <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="500" height="400" rx="8" fill="#111"/>
+                <rect x="50" y="100" width="400" height="200" rx="6" fill="#1a1a1a" stroke="#c9a84c" stroke-width="0.5"/>
+                <line x1="250" y1="100" x2="250" y2="300" stroke="#333" stroke-width="0.5" stroke-dasharray="4 4"/>
+                <ellipse cx="250" cy="200" rx="40" ry="40" stroke="#c9a84c" stroke-width="0.5" fill="none"/>
+                <rect x="50" y="90" width="400" height="10" rx="2" fill="#222"/>
+                <rect x="50" y="300" width="400" height="10" rx="2" fill="#222"/>
+                <rect x="60" y="310" width="10" height="60" rx="2" fill="#252525"/>
+                <rect x="430" y="310" width="10" height="60" rx="2" fill="#252525"/>
+                <rect x="60" y="310" width="10" height="60" rx="2" fill="#252525"/>
+                <rect x="430" y="310" width="10" height="60" rx="2" fill="#252525"/>
+                <text x="250" y="55" text-anchor="middle" fill="#c9a84c" font-family="Inter" font-size="13" font-weight="600" letter-spacing="4">INFINITY</text>
+                <text x="250" y="75" text-anchor="middle" fill="#555" font-family="Inter" font-size="10">Vista superior · Reemplazar con foto real</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="design__content">
+          <span class="section__label reveal" data-i18n="design.label">Diseño</span>
+          <h2 class="section__title reveal" data-i18n="design.title">Donde la estética se encuentra con el rendimiento</h2>
+          <p class="section__text reveal" data-i18n="design.text1">Diseñado en colaboración con Estudio Novo, estudio con sede en Zaragoza y 30 años de experiencia en diseño industrial. Cada curva, cada material, cada acabado ha sido seleccionado para equilibrar belleza y función.</p>
+          <p class="section__text reveal" data-i18n="design.text2">La resistencia de los materiales ha sido estudiada meticulosamente para cumplir con los requisitos del juego: efecto de rebote, medidas reglamentarias y durabilidad bajo uso intensivo de competición.</p>
+          <div class="design__credits reveal">
+            <div class="design__credit">
+              <span class="design__credit-label" data-i18n="design.mfg">Fabricado por</span>
+              <span class="design__credit-value">Futbolines Val</span>
+            </div>
+            <div class="design__credit">
+              <span class="design__credit-label" data-i18n="design.designed">Diseñado con</span>
+              <span class="design__credit-value">Estudio Novo</span>
+            </div>
+            <div class="design__credit">
+              <span class="design__credit-label" data-i18n="design.origin">Origen</span>
+              <span class="design__credit-value">Zaragoza, España</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- World Cup -->
+  <section class="worldcup section" id="worldcup">
+    <div class="worldcup__bg">
+      <div class="worldcup__glow"></div>
+    </div>
+    <div class="container">
+      <div class="worldcup__content">
+        <span class="section__label reveal" data-i18n="worldcup.label">Mundial 2025</span>
+        <h2 class="worldcup__title reveal" data-i18n="worldcup.title">Mesa oficial del Campeonato Mundial de Futbolín 2025</h2>
+        <p class="worldcup__text reveal" data-i18n="worldcup.text">Zaragoza acoge el Campeonato Mundial de Futbolín del 23 al 29 de junio de 2025, en el Pabellón Príncipe Felipe. El Infinity Val ha sido seleccionado como la mesa oficial del torneo, consolidando su posición como referente mundial.</p>
+        <div class="worldcup__details reveal">
+          <div class="worldcup__detail">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="currentColor"/><path d="M12.5 7H11V13L16.25 16.15L17 14.92L12.5 12.25V7Z" fill="currentColor"/></svg>
+            <div>
+              <strong data-i18n="worldcup.when">23 – 29 junio 2025</strong>
+              <span data-i18n="worldcup.whenLabel">Fecha</span>
+            </div>
+          </div>
+          <div class="worldcup__detail">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/></svg>
+            <div>
+              <strong>Pabellón Príncipe Felipe</strong>
+              <span>Zaragoza, España</span>
+            </div>
+          </div>
+          <div class="worldcup__detail">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor"/></svg>
+            <div>
+              <strong data-i18n="worldcup.official">Mesa oficial ITSF</strong>
+              <span data-i18n="worldcup.officialLabel">Reconocimiento internacional</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="specs section" id="specs">
+    <div class="container">
+      <div class="specs__header">
+        <span class="section__label reveal" data-i18n="specs.label">Especificaciones</span>
+        <h2 class="section__title reveal" data-i18n="specs.title">Detalles técnicos</h2>
+      </div>
+      <div class="specs__grid">
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.weight">Peso</span>
+          <span class="spec-item__value">130 kg</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.dimensions">Dimensiones aprox.</span>
+          <span class="spec-item__value">165 × 95 × 100 cm</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.ball">Bola</span>
+          <span class="spec-item__value" data-i18n="specs.ballValue">Resina plástica · 34 mm · 36 g</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.certification">Certificación</span>
+          <span class="spec-item__value">ITSF Official</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.lighting">Iluminación</span>
+          <span class="spec-item__value" data-i18n="specs.lightingValue">LED integrada</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.scorer">Marcador</span>
+          <span class="spec-item__value" data-i18n="specs.scorerValue">Electrónico programable</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.players">Muñecos</span>
+          <span class="spec-item__value" data-i18n="specs.playersValue">2 piernas · Medidas reglamentarias</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.style">Estilo de juego</span>
+          <span class="spec-item__value" data-i18n="specs.styleValue">Español · Rápido y enérgico</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.warranty">Garantía</span>
+          <span class="spec-item__value" data-i18n="specs.warrantyValue">10 años</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.federation">Federaciones</span>
+          <span class="spec-item__value" data-i18n="specs.federationValue">ITSF · RFEF</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.manufacturing">Fabricación</span>
+          <span class="spec-item__value" data-i18n="specs.manufacturingValue">100% artesanal</span>
+        </div>
+        <div class="spec-item reveal">
+          <span class="spec-item__label" data-i18n="specs.origin">Origen</span>
+          <span class="spec-item__value">Zaragoza, España</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__content">
+        <span class="section__label reveal" data-i18n="contact.label">Contacto</span>
+        <h2 class="contact__title reveal" data-i18n="contact.title">Experimenta el Infinity</h2>
+        <p class="contact__text reveal" data-i18n="contact.text">Ponte en contacto con nosotros para obtener información sobre precios, disponibilidad y opciones de personalización. Cada futbolín es fabricado bajo pedido con la máxima atención al detalle.</p>
+        <div class="contact__methods reveal">
+          <a href="mailto:val@futbolinesval.com" class="contact__method">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>val@futbolinesval.com</span>
+          </a>
+          <a href="https://futbolinesval.com" target="_blank" rel="noopener" class="contact__method">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M2 12H22" stroke="currentColor" stroke-width="1.5"/><path d="M12 2C14.5 4.5 16 8 16 12C16 16 14.5 19.5 12 22C9.5 19.5 8 16 8 12C8 8 9.5 4.5 12 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>futbolinesval.com</span>
+          </a>
+          <div class="contact__method">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>Pol. El Plano, C/A, Nave 15<br>50430 María de Huerva, Zaragoza</span>
+          </div>
+        </div>
+        <div class="contact__cta reveal">
+          <a href="mailto:val@futbolinesval.com" class="btn btn--primary btn--lg" data-i18n="contact.cta">Solicitar presupuesto</a>
+        </div>
+        <div class="contact__social reveal">
+          <a href="https://www.instagram.com/futbolin_infinity/" target="_blank" rel="noopener" aria-label="Instagram" class="contact__social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          </a>
+          <a href="https://x.com/futbolinesval" target="_blank" rel="noopener" aria-label="X / Twitter" class="contact__social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4L10.5 12.5L4 20H6L11.5 14L16 20H20L13.5 11.5L20 4H18L12.5 10L8 4H4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <span class="footer__logo">VAL <span class="footer__logo-accent">INFINITY</span></span>
+          <p class="footer__tagline" data-i18n="footer.tagline">La experiencia definitiva del futbolín</p>
+        </div>
+        <div class="footer__copy">
+          <p>&copy; <span id="year"></span> Futbolines Val. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+          <p data-i18n="footer.location">María de Huerva, Zaragoza, España</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
